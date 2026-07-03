@@ -3,4 +3,8 @@ My Discord is @bwittenfangz ! Feel free to go dm or friend me. I am almost alway
 
 
 
-My 
+My Tiktok is @lovesabbacchio (lol). I post pictures of things nearby me whilst I'm outside and I try to make a JoJo reference out of it. Otherwise, it's some art of mine or a lazy edit. Yes, you may ask me to be your tiktok mutual and you may ask me to like one of your videos.
+
+
+
+yes!
