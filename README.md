@@ -7,4 +7,7 @@ My Tiktok is @lovesabbacchio (lol). I post pictures of things nearby me whilst I
 
 
 
-yes!
+My Roblox is @miqvue (Kairi). I'm usually cosplaying a JoJo character. I will not use chat. I often play with my friends, again, such as JamTime. I usually play things like Gacha Online, Animal Hospital, Catalog Avatar Creator, etc. I accept friend requests, but if we do not interact after a long period of time, I will end up unfriending you to keep my friend's list clear.
+
+
+
